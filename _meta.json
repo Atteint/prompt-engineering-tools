@@ -1,0 +1,7 @@
+{
+  "name": "prompt-engineering-tools",
+  "description": "AI 提示词工程工具集 - 基于 Claude/OpenAI/Gemini/Grok/Perplexity 泄露提示词分析提炼的最佳实践",
+  "version": "1.0.1",
+  "author": "Ivan",
+  "tags": ["prompt-engineering", "system-prompt", "ai-tools", "best-practices"]
+}
